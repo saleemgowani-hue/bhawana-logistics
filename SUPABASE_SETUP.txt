@@ -1,0 +1,19 @@
+Wahi purana Supabase project chalega, sirf nayi table banani hai. SQL Editor mein ye Run karein:
+
+create table if not exists lr_bhawana (
+  lr_no text primary key,
+  data text not null,
+  updated timestamptz default now()
+);
+grant usage on schema public to service_role;
+grant all on table public.lr_bhawana to service_role;
+alter table public.lr_bhawana enable row level security;
+
+Streamlit Cloud > app > Settings > Secrets:
+
+GEMINI_API_KEY = "..."
+SUPABASE_URL = "https://xxxx.supabase.co"
+SUPABASE_KEY = "service_role wali key"
+QR_SECRET = "koi lamba gupt shabd"
+
+Saved LR page par "Storage: Supabase" dikhna chahiye. Service_role key GitHub par kabhi na daalein.
