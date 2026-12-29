@@ -3013,6 +3013,7 @@ login_gate()
 init()   # yahan, taaki saare helper functions pehle ban chuke hon (warna agla LR number galat aata tha)
 st.title("🚚 Bhawana Logistics")
 st.caption("Bolkar LR, Invoice aur Hisab")
+st.title("🎤 बोलकर या फॉर्म भरकर LR बनाएं")
 def share_button(pdf_bytes, fname, text, phone="", key="sh"):
     """Mobile: PDF seedha WhatsApp/Email/Gmail mein (Share). Computer: WhatsApp Web khulta hai aur PDF download hoti hai - wahan attach karein."""
     import streamlit.components.v1 as components
