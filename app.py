@@ -3014,6 +3014,19 @@ init()   # yahan, taaki saare helper functions pehle ban chuke hon (warna agla L
 st.title("🚚 Bhawana Logistics")
 st.caption("Bolkar LR, Invoice aur Hisab")
 st.title("🎤 बोलकर या फॉर्म भरकर LR बनाएं")
+with st.expander("📲 Mobile par icon banayein – baar baar WhatsApp mein link na dhoondhein"):
+    st.markdown(
+        "Ek baar ye kar lein, phir mobile ki screen par software ka **icon** ban jayega. Us par tap karte hi software seedha khulega.\n\n"
+        "**Android (Chrome):**\n"
+        "1. Ye software **Chrome** mein kholein (WhatsApp ke andar khula ho to upar ⋮ dabakar **Open in Chrome** chunein).\n"
+        "2. Chrome mein upar daayein **⋮ (teen dot)** dabayein.\n"
+        "3. **Add to Home screen** (ya *Home screen par jodein*) dabayein, naam rakhein, phir **Add**.\n\n"
+        "**iPhone (Safari):**\n"
+        "1. Ye software **Safari** mein kholein.\n"
+        "2. Neeche **Share ⬆️** button dabayein.\n"
+        "3. **Add to Home Screen** chunkar **Add** dabayein.\n\n"
+        "💡 Computer par: Chrome mein upar address bar ke paas ⭐ dabakar bookmark kar lein, ya ⋮ → *Cast, save and share* → **Install page as app**."
+    )
 def share_button(pdf_bytes, fname, text, phone="", key="sh"):
     """Mobile: PDF seedha WhatsApp/Email/Gmail mein (Share). Computer: WhatsApp Web khulta hai aur PDF download hoti hai - wahan attach karein."""
     import streamlit.components.v1 as components
